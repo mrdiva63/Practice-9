@@ -1,0 +1,284 @@
+{
+  "versions": [
+    {
+      "schema": 1,
+      "id": "pythoncore-3.11-64",
+      "sort-version": "3.11.9",
+      "company": "PythonCore",
+      "tag": "3.11-64",
+      "install-for": [
+        "3.11.9-64",
+        "3.11-64",
+        "3-64"
+      ],
+      "alias": [
+        {
+          "target": "python.exe",
+          "name": "python3.11.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.11-64.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.11.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.11-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3-64.exe"
+        }
+      ],
+      "display-name": "Python 3.11.9",
+      "executable": ".\\python.exe",
+      "url": "pythoncore-3.11-64-3.11.9.zip",
+      "hash": {
+        "sha256": "4ba90a4ab8990891033d37ff04d2047fdae8948d0d2729a68d3a6a17c585b681"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "pythoncore-3.12-64",
+      "sort-version": "3.12.10",
+      "company": "PythonCore",
+      "tag": "3.12-64",
+      "install-for": [
+        "3.12.10-64",
+        "3.12-64",
+        "3-64"
+      ],
+      "alias": [
+        {
+          "target": "python.exe",
+          "name": "python3.12.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.12-64.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.12.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.12-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3-64.exe"
+        }
+      ],
+      "display-name": "Python 3.12.10",
+      "executable": ".\\python.exe",
+      "url": "pythoncore-3.12-64-3.12.10.zip",
+      "hash": {
+        "sha256": "8649692de846c56a7189d6dae5c322ab20deb1b5908b6f39426b62a36f39415d"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "pythoncore-3.12-arm64",
+      "sort-version": "3.12.10",
+      "company": "PythonCore",
+      "tag": "3.12-arm64",
+      "install-for": [
+        "3.12.10-arm64",
+        "3.12-arm64",
+        "3-arm64"
+      ],
+      "alias": [
+        {
+          "target": "python.exe",
+          "name": "python3.12.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.12-arm64.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3-arm64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.12.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.12-arm64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3-arm64.exe"
+        }
+      ],
+      "display-name": "Python 3.12.10 (ARM64)",
+      "executable": ".\\python.exe",
+      "url": "pythoncore-3.12-arm64-3.12.10.zip",
+      "hash": {
+        "sha256": "20a5b1a707d899ffdfc5e3086d7372f7cc95eeea344d48ae256047cb7075cf63"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "pythoncore-3.13-64",
+      "sort-version": "3.13.12",
+      "company": "PythonCore",
+      "tag": "3.13-64",
+      "install-for": [
+        "3.13.12-64",
+        "3.13-64",
+        "3-64"
+      ],
+      "alias": [
+        {
+          "target": "python.exe",
+          "name": "python3.13.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.13-64.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.13.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.13-64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3-64.exe"
+        }
+      ],
+      "display-name": "Python 3.13.12",
+      "executable": ".\\python.exe",
+      "url": "pythoncore-3.13-64-3.13.12.zip",
+      "hash": {
+        "sha256": "9089c1f0d720f7c913cd4caf600e6761b0a4d5b90ccf34229fe418ff64a5da5f"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "pythoncore-3.13-arm64",
+      "sort-version": "3.13.12",
+      "company": "PythonCore",
+      "tag": "3.13-arm64",
+      "install-for": [
+        "3.13.12-arm64",
+        "3.13-arm64",
+        "3-arm64"
+      ],
+      "alias": [
+        {
+          "target": "python.exe",
+          "name": "python3.13.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.13-arm64.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3.exe"
+        },
+        {
+          "target": "python.exe",
+          "name": "python3-arm64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.13.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.13-arm64.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3.exe"
+        },
+        {
+          "target": "pythonw.exe",
+          "windowed": 1,
+          "name": "pythonw3-arm64.exe"
+        }
+      ],
+      "display-name": "Python 3.13.12 (ARM64)",
+      "executable": ".\\python.exe",
+      "url": "pythoncore-3.13-arm64-3.13.12.zip",
+      "hash": {
+        "sha256": "219f0f991d7765c459d613a9f761bc7d859b1a3b44081248323bacd43c70a5b0"
+      }
+    }
+  ]
+}
